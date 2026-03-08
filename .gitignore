@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# NotebookLM auth (NEVER commit)
+.notebooklm/
+
+# Environment
+.env
+.env.local
+
+# Output files
+*.mp3
+*.mp4
+*.pdf
+*.pptx
+*.png
+*.csv
+output/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
